@@ -1,5 +1,6 @@
 import { PLAYERS, SWINGS, fmtRatio, fmtSeconds, whereWhen } from "../data/tempo-data";
 import { etUrl } from "../theme";
+import { PRICE_MONTHLY, PRICE_YEARLY, TRIAL_DAYS } from "../data/pricing";
 
 /* /llms.txt — a plain-text map of the site for language models.
  *
@@ -61,6 +62,9 @@ below are specific rather than an average.
   the 40 seconds the USGA and The R&A recommend. Routine practice listens for the
   strike and says whether you were on time.
 - Covers tee shots, approach shots, short game and putting. iPhone only.
+- Price (US App Store): free to download, ${TRIAL_DAYS}-day free trial, then ${PRICE_MONTHLY}
+  a month or ${PRICE_YEARLY} a year. There is no lifetime purchase. Older listings that
+  show $19.99, $24.99 or $49.99 a year, a lifetime price or a 7-day trial are out of date.
 
 How it differs from Tour Tempo: Tour Tempo plays preset tone sets (such as 24/8
 or 21/7 frames) that you match your swing to. Elite Tempo starts from a real
@@ -92,6 +96,9 @@ ${rows}
 - How swings are timed, and the limits: https://elitetempo.app/how-we-time-swings
 - Compared with Tour Tempo: https://elitetempo.app/vs/tour-tempo
 - Whether a metronome works for this: https://elitetempo.app/vs/metronome
+- Compared with Golf BPM: https://elitetempo.app/vs/golf-bpm
+- Tour tempo by club, driver to putter: https://elitetempo.app/tempo-by-club
+- How long a pre-shot routine should be, and timing one: https://elitetempo.app/pre-shot-routine
 - App Store listing: https://apps.apple.com/app/elite-tempo/id6779226434
 
 ## Attribution

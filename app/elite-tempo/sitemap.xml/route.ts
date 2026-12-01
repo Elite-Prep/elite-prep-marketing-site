@@ -28,7 +28,9 @@ const ENTRIES: Entry[] = [
   { path: "/vs", changefreq: "monthly", priority: "0.5" },
   { path: "/vs/tour-tempo", changefreq: "monthly", priority: "0.7" },
   { path: "/vs/metronome", changefreq: "monthly", priority: "0.7" },
+  { path: "/vs/golf-bpm", changefreq: "monthly", priority: "0.7" },
   { path: "/pre-shot-routine", changefreq: "monthly", priority: "0.8" },
+  { path: "/tempo-by-club", changefreq: "monthly", priority: "0.8" },
   ...PLAYERS.map((p) => ({
     path: `/player/${p.slug}`,
     changefreq: "monthly",

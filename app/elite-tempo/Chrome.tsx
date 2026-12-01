@@ -83,6 +83,7 @@ const FOOTER_COLUMNS = [
     links: [
       { label: "Tempo library", href: "/tempos" },
       { label: "Pre-shot routine", href: "/pre-shot-routine" },
+      { label: "Tempo by club", href: "/tempo-by-club" },
       { label: "FAQs", href: "/faq" },
       { label: "How we time swings", href: "/how-we-time-swings" },
     ],

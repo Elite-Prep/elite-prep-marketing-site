@@ -9,7 +9,7 @@ import { description } from "../../seo";
 
 const TITLE = "Compare Elite Tempo";
 const DESCRIPTION = description(
-  "How Elite Tempo compares with Tour Tempo and with a metronome.",
+  "How Elite Tempo compares with Tour Tempo, Golf BPM and a metronome.",
 );
 
 export const metadata: Metadata = {
@@ -43,6 +43,11 @@ const PAGES = [
     href: "/vs/metronome",
     title: "Elite Tempo vs a metronome",
     line: "Timing from your real swing, not a click track.",
+  },
+  {
+    href: "/vs/golf-bpm",
+    title: "Elite Tempo vs Golf BPM",
+    line: "Practicing to music, or measuring your own swing and routine.",
   },
 ];
 
