@@ -14,6 +14,10 @@
       "event": "The Open Championship", "result": "Won by 8",
       "tagline": "2000 Open Championship · Won by 8",
       "story": "Tiger Woods, 2000 Open Championship at St. Andrews: an eight-shot win at 24 that completed the career Grand Slam. Off the tee, a long, patient 0.82s backswing winding into a 0.22s release, a towering 3.69:1 over 1.05 seconds." },
+    { "id": "Tiger Woods-2020-driver",
+      "player": "Tiger Woods", "year": 2020, "club": "driver", "startS": 0, "topS": 0.733, "impactS": 0.933, "ratio": 3.67,
+      "clubLabel": "Driver", "free": true,
+      "story": "Tiger Woods, 2020, with the driver. The swing onboarding plays you first. A 0.73s backswing into a 0.20s release, 3.7:1 over 0.93 seconds." },
     { "id": "Rory McIlroy-2014-driver-16th-Final round",
       "player": "Rory McIlroy", "year": 2014, "club": "driver", "startS": 1.62, "topS": 2.251, "impactS": 2.509, "ratio": 2.45,
       "clubLabel": "Driver", "youtubeID": "54Q4OBjGL0U",
@@ -84,6 +88,14 @@
     {"id": "Justin Thomas-2019-iron", "player": "Justin Thomas", "year": 2019, "club": "iron", "startS": 0, "topS": 0.84, "impactS": 1.14, "ratio": 2.8, "clubLabel": "Iron", "youtubeID": "IDRh0UwgwCQ", "tagline": "2019 · Iron", "story": "Justin Thomas, 2019, iron: 0.84s back and 0.30s down, a 2.8:1 tempo over 1.14 seconds."},
     {"id": "Nelly Korda-2023-driver", "player": "Nelly Korda", "year": 2023, "club": "driver", "startS": 0, "topS": 0.94, "impactS": 1.24, "ratio": 3.13, "clubLabel": "Driver", "youtubeID": "CHXB4Nzwh00", "tagline": "2023 · Driver", "story": "Nelly Korda, 2023, driver: 0.94s back and 0.30s down, a 3.1:1 tempo over 1.24 seconds."},
     {"id": "Jake Knapp-2025-driver", "player": "Jake Knapp", "year": 2025, "club": "driver", "startS": 0, "topS": 0.88, "impactS": 1.12, "ratio": 3.67, "clubLabel": "Driver", "youtubeID": "62raDDqsTpo", "tagline": "2025 · Driver", "story": "Jake Knapp, 2025, driver: 0.88s back and 0.24s down, a 3.7:1 tempo over 1.12 seconds."},
-    {"id": "Jake Knapp-2025-iron", "player": "Jake Knapp", "year": 2025, "club": "iron", "startS": 0, "topS": 0.86, "impactS": 1.06, "ratio": 4.3, "clubLabel": "Iron", "youtubeID": "62raDDqsTpo", "tagline": "2025 · Iron", "story": "Jake Knapp, 2025, iron: 0.86s back and 0.20s down, a 4.3:1 tempo over 1.06 seconds."}
+    {"id": "Jake Knapp-2025-iron", "player": "Jake Knapp", "year": 2025, "club": "iron", "startS": 0, "topS": 0.86, "impactS": 1.06, "ratio": 4.3, "clubLabel": "Iron", "youtubeID": "62raDDqsTpo", "tagline": "2025 · Iron", "story": "Jake Knapp, 2025, iron: 0.86s back and 0.20s down, a 4.3:1 tempo over 1.06 seconds."},
+    {"id": "Ludvig Åberg-2024-driver", "player": "Ludvig Åberg", "year": 2024, "club": "driver", "startS": 0, "topS": 0.68, "impactS": 0.92, "ratio": 2.83, "clubLabel": "Driver", "youtubeID": "dyYNbWyeoAQ", "tagline": "2024 · Driver", "story": "Ludvig Åberg, 2024, driver: 0.68s back and 0.24s down, a 2.8:1 tempo over 0.92 seconds."},
+    {"id": "Adam Scott-2020-driver", "player": "Adam Scott", "year": 2020, "club": "driver", "startS": 0, "topS": 0.758, "impactS": 1.017, "ratio": 2.93, "clubLabel": "Driver", "youtubeID": "VfFOO-jr7fI", "tagline": "2020 · Driver", "story": "Adam Scott, 2020, driver: 0.76s back and 0.26s down, a 2.9:1 tempo over 1.02 seconds."},
+    {"id": "Adam Scott-2019-pitch", "player": "Adam Scott", "year": 2019, "club": "pitch", "startS": 0, "topS": 0.74, "impactS": 1.04, "ratio": 2.47, "clubLabel": "Pitching wedge", "youtubeID": "9BwhHZ3ODT4", "tagline": "2019 · Pitching wedge", "story": "Adam Scott, 2019, pitching wedge: 0.74s back and 0.30s down, a 2.5:1 tempo over 1.04 seconds."},
+    {"id": "Jason Day-2015-pitch", "player": "Jason Day", "year": 2015, "club": "pitch", "startS": 0, "topS": 0.501, "impactS": 0.767, "ratio": 1.88, "clubLabel": "Wedge", "youtubeID": "-ri71REi9Ko", "tagline": "2015 · Wedge", "story": "Jason Day, 2015, wedge: 0.50s back and 0.27s down, a 1.9:1 tempo over 0.77 seconds."},
+    {"id": "Jason Day-2015-putt", "player": "Jason Day", "year": 2015, "club": "putt", "startS": 0, "topS": 0.567, "impactS": 0.801, "ratio": 2.43, "clubLabel": "Putter", "youtubeID": "-ri71REi9Ko", "tagline": "2015 · Putter", "story": "Jason Day, 2015, putter: 0.57s back and 0.23s down, a 2.4:1 tempo over 0.80 seconds."},
+    {"id": "Denny McCarthy-2024-putt", "player": "Denny McCarthy", "year": 2024, "club": "putt", "startS": 0, "topS": 0.467, "impactS": 0.734, "ratio": 1.75, "clubLabel": "Putter", "youtubeID": "oxCPaS4UFoY", "tagline": "2024 · Putter", "story": "Denny McCarthy, 2024, putter: 0.47s back and 0.27s down, a 1.8:1 tempo over 0.73 seconds."},
+    {"id": "Ernie Els-2012-driver", "player": "Ernie Els", "year": 2012, "club": "driver", "startS": 0, "topS": 0.767, "impactS": 1.067, "ratio": 2.56, "clubLabel": "Driver", "youtubeID": "Bu8otBF4mVU", "tagline": "2012 · Driver", "story": "Ernie Els, 2012, driver: 0.77s back and 0.30s down, a 2.6:1 tempo over 1.07 seconds."},
+    {"id": "Vijay Singh-2012-driver", "player": "Vijay Singh", "year": 2012, "club": "driver", "startS": 0, "topS": 0.75, "impactS": 1.1, "ratio": 2.14, "clubLabel": "Driver", "youtubeID": "P_-ebzsWI2g", "tagline": "2012 · Driver", "story": "Vijay Singh, 2012, driver: 0.75s back and 0.35s down, a 2.1:1 tempo over 1.10 seconds."}
   ]
 }
