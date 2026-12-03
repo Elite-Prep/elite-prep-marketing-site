@@ -20,7 +20,7 @@ export default function EliteTempoPrivacy() {
           Privacy Policy
         </h1>
         <p className="mb-4 text-[15px]" style={{ color: MUTED }}>
-          Elite Tempo · Effective June 14, 2026 · Updated November 6, 2026
+          Elite Tempo · Effective June 14, 2026 · Updated December 2, 2026
         </p>
         <p className="mb-10 text-[17px] leading-[1.6]" style={{ color: MUTED }}>
           Elite Tempo (&quot;the app,&quot; &quot;we,&quot; &quot;us&quot;) is
@@ -56,22 +56,27 @@ export default function EliteTempoPrivacy() {
             <ul className="flex list-disc flex-col gap-1.5 pl-5">
               <li>
                 <strong style={{ color: INK }}>
-                  Anonymous usage statistics (TelemetryDeck).
+                  Usage statistics and screen recordings (PostHog).
                 </strong>{" "}
-                App Store builds of Elite Tempo use{" "}
-                <strong style={{ color: INK }}>TelemetryDeck</strong>, a
-                privacy-focused analytics service, to count how the app is used:
-                for example, that onboarding was finished, a tempo was played, a
-                practice session was completed and how long it lasted, a swing was
-                saved and which club it was labeled with, the subscription screen
-                was shown, or a subscription or free trial was started and which
-                plan it was. Each report also carries the app version, iOS
-                version, device model, and language and region settings. Reports
-                are tied to an{" "}
-                <strong style={{ color: INK }}>anonymized device identifier</strong>,
-                a one-way hash generated on the device, so we can count returning
-                users without knowing who they are. We cannot use it to identify
-                you, and it is not linked to your name, email, or Apple ID.
+                Elite Tempo uses{" "}
+                <strong style={{ color: INK }}>PostHog</strong>, an analytics
+                service, to record how the app is used: for example, that the app
+                was opened or closed, onboarding was finished, a tempo was played,
+                a practice session was completed and how long it lasted, a swing
+                was saved and which club it was labeled with, the subscription
+                screen was shown, or a subscription or free trial was started and
+                which plan it was. Each report also carries the app version, iOS
+                version, device model, language and region settings, and an
+                approximate location (country and city) worked out from your
+                internet address. Reports are{" "}
+                <strong style={{ color: INK }}>linked to your account ID</strong>,
+                a random identifier, so we can tell that the same account came
+                back. We do not send PostHog your name or your email. PostHog also
+                records{" "}
+                <strong style={{ color: INK }}>pictures of the app&apos;s screens</strong>{" "}
+                as you use it, so we can see where people get stuck. Text you
+                type, the camera view, and your swing and routine videos are
+                hidden in these recordings.
               </li>
               <li>
                 <strong style={{ color: INK }}>
@@ -132,8 +137,10 @@ export default function EliteTempoPrivacy() {
             </p>
           </Section>
 
-          {/* The app sends anonymous usage counts (TelemetryDeck, since PR #56)
-              and crash reports (Sentry, PR #59), described above. The site uses a
+          {/* The app sends usage statistics and screen recordings (PostHog, since
+              1.7.x, Nov 17 2026; TelemetryDeck was removed) and crash reports
+              (Sentry, PR #59), described above. Keep this in step with
+              PrivacyInfo.xcprivacy in the app. The site uses a
               cookieless first-party counter. If Google Analytics or an ad pixel is
               ever added, this section has to be rewritten, with a consent banner. */}
           <Section title="This website">
@@ -195,7 +202,7 @@ export default function EliteTempoPrivacy() {
               </li>
               <li>
                 To understand which features get used and where people get stuck,
-                using the anonymous usage statistics.
+                using the usage statistics and screen recordings.
               </li>
               <li>
                 To find and fix crashes, freezes, and slow screens, using the crash
@@ -221,8 +228,8 @@ export default function EliteTempoPrivacy() {
                 opt-in contact records for us.
               </li>
               <li>
-                <strong style={{ color: INK }}>TelemetryDeck</strong>, which
-                processes the anonymous usage statistics.
+                <strong style={{ color: INK }}>PostHog</strong>, which processes
+                the usage statistics and screen recordings.
               </li>
               <li>
                 <strong style={{ color: INK }}>Sentry</strong>, which processes crash
@@ -242,10 +249,13 @@ export default function EliteTempoPrivacy() {
                 their videos for good. Logging out removes them from that phone.
               </li>
               <li>
-                <strong style={{ color: INK }}>Usage statistics and crash reports</strong>{" "}
-                are anonymous and are kept by TelemetryDeck and Sentry under their
-                standard retention periods. Because they are not tied to you, we
-                cannot look up or delete the reports from one person.
+                <strong style={{ color: INK }}>Usage statistics and screen recordings</strong>{" "}
+                are kept by PostHog under its standard retention period. They are
+                linked to your account ID, so you can contact us (below) to have
+                yours deleted.{" "}
+                <strong style={{ color: INK }}>Crash reports</strong> are kept by
+                Sentry under its standard retention period. They are not tied to
+                you, so we cannot look up or delete the reports from one person.
               </li>
               <li>
                 <strong style={{ color: INK }}>Email opt-in records</strong> are
@@ -258,9 +268,13 @@ export default function EliteTempoPrivacy() {
 
           <Section title="Children">
             <p>
-              Elite Tempo is meant for a general audience and is not directed to
-              children under 13. We do not knowingly collect personal information
-              from children under 13.
+              Elite Tempo is for golfers of all ages. A golfer who is 13 or older
+              can create their own account. A child under 13 may use the app only
+              on an account that a parent or guardian creates with the
+              parent&apos;s own email address and manages for the child. We do not
+              knowingly let a child under 13 create an account. If you believe a
+              child under 13 has created one, contact us (below) and we will
+              delete the account and everything saved in it.
             </p>
           </Section>
 
