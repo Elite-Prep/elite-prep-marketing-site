@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   /* Kept under the limit the way Google actually reads it: the strongest specific
      fact first, because the tail is what gets cut when a phone shows less. */
   description: description(
-    `Golf swing tempo trainer for iPhone and Android. Match ${SWINGS.length} tour swings hand-timed to 1/100s, then record your own and get your exact ratio. Free for ${TRIAL_DAYS} days.`,
+    `Golf swing tempo trainer for iPhone and Android. Match ${SWINGS.length} tour swings hand-timed to 1/100s, then record your own and get your ratio. Free for ${TRIAL_DAYS} days.`,
   ),
   alternates: { canonical: etUrl() },
   keywords: [
