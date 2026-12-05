@@ -24,7 +24,7 @@ export default function FloatingHeader() {
       className="fixed inset-x-0 top-0 z-50 transition-shadow duration-200"
       style={{
         paddingTop: "env(safe-area-inset-top, 0px)",
-        background: "#FFFCF0",
+        background: "#FFF9EF",
         boxShadow: scrolled ? "0 1px 0 rgba(20,21,24,0.08), 0 6px 20px -12px rgba(20,21,24,0.25)" : "none",
       }}
     >

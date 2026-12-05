@@ -245,7 +245,7 @@ export default function HeroCarousel({
               className="block h-2 rounded-full transition-all duration-300"
               style={{
                 width: i === front ? 20 : 8,
-                background: i === front ? "#121417" : "rgba(18,20,23,0.28)",
+                background: i === front ? "#171717" : "rgba(18,20,23,0.28)",
               }}
             />
           </button>

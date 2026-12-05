@@ -19,7 +19,7 @@ export default function ReviewsBand({ reviews, photo, light = false }: { reviews
   return (
     <section aria-roledescription="carousel" aria-label="What golfers say" className="mt-[clamp(56px,8vw,96px)] overflow-hidden">
       <div
-        className={`relative isolate flex flex-col items-center justify-center px-[max(20px,env(safe-area-inset-left,0px))] text-center ${light ? "py-4 text-[#141518]" : "min-h-[clamp(520px,58vw,680px)] bg-[#2A3A26] py-16 text-white"}`}
+        className={`relative isolate flex flex-col items-center justify-center px-[max(20px,env(safe-area-inset-left,0px))] text-center ${light ? "py-4 text-[#171717]" : "min-h-[clamp(520px,58vw,680px)] bg-[#2A3A26] py-16 text-white"}`}
       >
         {/* A lazy picture, not a CSS background: a background downloads at once even
             far down the page, and slowed the hero picture on slow phones (11-05). */}
@@ -30,19 +30,19 @@ export default function ReviewsBand({ reviews, photo, light = false }: { reviews
             <div aria-hidden className="absolute inset-0 -z-10 bg-[rgba(20,21,24,0.76)]" />
           </>
         )}
-        <p className={`m-0 text-[16px] font-semibold ${light ? "text-[#5F6065]" : "text-white/80"}`}>What golfers are saying</p>
+        <p className={`m-0 text-[16px] font-semibold ${light ? "text-[#4D4D44]" : "text-white/80"}`}>What golfers are saying</p>
         <figure key={i} className="et-quote m-0 mt-6 max-w-[22em]">
           <blockquote className="m-0 text-[clamp(22px,2.8vw,34px)] font-semibold leading-[1.22] tracking-[-0.02em] [text-wrap:balance]">
             “{r.body}”
           </blockquote>
-          <figcaption className={`mt-5 text-[16px] ${light ? "text-[#5F6065]" : "text-white/80"}`}>{r.name}, App Store</figcaption>
+          <figcaption className={`mt-5 text-[16px] ${light ? "text-[#4D4D44]" : "text-white/80"}`}>{r.name}, App Store</figcaption>
         </figure>
         <div className="mt-8 flex gap-3">
           <button
             type="button"
             onClick={() => go(-1)}
             aria-label="Previous review"
-            className={`grid h-11 w-11 cursor-pointer place-items-center rounded-full border bg-transparent transition ${light ? "border-[#141518]/30 text-[#141518] hover:bg-black/5" : "border-white/50 text-white hover:bg-white/10"}`}
+            className={`grid h-11 w-11 cursor-pointer place-items-center rounded-full border bg-transparent transition ${light ? "border-[#171717]/30 text-[#171717] hover:bg-black/5" : "border-white/50 text-white hover:bg-white/10"}`}
           >
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
               <path d="M15 6l-6 6 6 6" />
@@ -52,7 +52,7 @@ export default function ReviewsBand({ reviews, photo, light = false }: { reviews
             type="button"
             onClick={() => go(1)}
             aria-label="Next review"
-            className={`grid h-11 w-11 cursor-pointer place-items-center rounded-full border-0 transition hover:brightness-95 ${light ? "bg-[#141518] text-white" : "bg-white text-[#141518]"}`}
+            className={`grid h-11 w-11 cursor-pointer place-items-center rounded-full border-0 transition hover:brightness-95 ${light ? "bg-[#171717] text-white" : "bg-white text-[#171717]"}`}
           >
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
               <path d="M9 6l6 6-6 6" />

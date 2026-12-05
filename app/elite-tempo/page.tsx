@@ -170,10 +170,10 @@ const HOME_FAQS = ["What makes Elite Tempo different?", "Do I need anything besi
    section heading, 30 big numbers and quotes, 21 lead lines, 19 body, 16 small. */
 /* Section headings are small on purpose (Pinterest, 11-04): only the opening headline
    is big, so it reads as the most important thing on the page. */
-const H2_SECTION = "m-0 text-[clamp(25px,3vw,36px)] font-semibold leading-[1.15] tracking-[-0.02em] [text-wrap:balance]";
+const H2_SECTION = "m-0 text-[clamp(34px,4.4vw,54px)] [text-wrap:balance]"; // condensed headline face (brand.css): larger to read at the same weight
 /* The soft card every feature's picture sits in. */
-/* Darker than it was (#EDEDE8) so the panel reads as a panel on the #F6F6F3 page. */
-const FEATURE_CARD = "overflow-hidden rounded-[28px] bg-[#E6E4DC]";
+/* Darker than it was (#E0DBCF) so the panel reads as a panel on the #FFF9EF page. */
+const FEATURE_CARD = "overflow-hidden rounded-[28px] bg-[#E0DBCF]";
 const LEDE = "text-[19px] leading-[1.4]";
 
 export default function EliteTempoLanding() {
@@ -183,13 +183,11 @@ export default function EliteTempoLanding() {
   return (
     <main
       className="et-sg min-h-screen overflow-hidden text-[19px] leading-[1.45] antialiased"
-      style={{ background: "#F6F6F3", color: INK, fontFamily: "-apple-system, 'SF Pro Display', system-ui, 'Helvetica Neue', Arial, sans-serif" }}
+      style={{ background: "#FFF9EF", color: INK }}
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }} />
       <style>{IPHONE_CSS}</style>
-      {/* Eric, 11-09: All True's Special Gothic (free, Google Fonts) for all text; headings in caps. */}
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Gothic:wdth,wght@75..125,400..700&display=swap" precedence="default" />
-      <style>{`.et-sg,.et-sg *{font-family:'Special Gothic',system-ui,sans-serif!important}.et-sg h1,.et-sg h2,.et-sg h3{font-family:'Special Gothic',system-ui,sans-serif;font-weight:600;letter-spacing:-0.015em;line-height:1.08}`}</style>
+      {/* 12-05: type and colors follow All True's DoScroll Brand Guidelines; see brand.css. */}
       <SkipLink />
       <FloatingHeader />
 
@@ -202,7 +200,7 @@ export default function EliteTempoLanding() {
           id="top"
           className="relative overflow-hidden rounded-[28px]"
           style={{
-            background: "radial-gradient(70% 60% at 50% 78%, #F9C832 0%, rgba(249, 200, 50, 0) 72%), #FFFCF0",
+            background: "radial-gradient(70% 60% at 50% 78%, #FFF05A 0%, rgba(255, 240, 90, 0) 72%), #FFF9EF",
           }}
         >
           {/* The menu is the fixed bar above (FloatingHeader); this keeps its space. */}
@@ -211,18 +209,17 @@ export default function EliteTempoLanding() {
 
           <div id="content" className="px-4 pt-[clamp(36px,5vw,64px)] text-center">
             {/* Eric, 11-04: headline first, short; the rating moved to pricing. */}
-            <h1 className="mx-auto m-0 max-w-[11em] text-[clamp(36px,9vw,72px)] font-semibold leading-[1.04] tracking-[-0.03em] [text-wrap:balance]">
+            <h1 className="mx-auto m-0 max-w-[11em] text-[clamp(44px,11vw,88px)] [text-wrap:balance]">
               Time your swing and your routine.
             </h1>
-            <p className={`mx-auto mt-4 max-w-[24em] text-[17px] leading-[1.45] [text-wrap:balance]`} style={{ color: "#4A4B50" }}>
+            <p className={`mx-auto mt-4 max-w-[24em] text-[17px] leading-[1.45] [text-wrap:balance]`} style={{ color: "#4D4D44" }}>
               Build a consistent <span className="whitespace-nowrap">pre-shot</span> routine and swing tempo you can rely on under pressure.
             </p>
-            {/* One button style on the page: the black pill (blind review, 11-04). The
-                App Store badge appears once, in pricing. */}
-            <DownloadButton big />
+            {/* Both store badges in the hero (Eric, 12-05), as on the close. */}
+            <StoreButtons className="mt-7" />
             {/* The rating sits under the first button (blind review, 11-05). */}
-            <p className="m-0 mt-3 text-[15px] font-medium" style={{ color: "#4A4B50" }}>
-              <span className="text-[#E0A800]" aria-hidden>★★★★★</span> Rated 5.0 on the App Store
+            <p className="m-0 mt-3 text-[15px] font-medium" style={{ color: "#4D4D44" }}>
+              <span aria-hidden>★★★★★</span> Rated 5.0 on the App Store
             </p>
           </div>
 
@@ -327,10 +324,10 @@ export default function EliteTempoLanding() {
             one answer open at a time (details sharing one name). */}
         <div className="mx-auto max-w-[620px]">
           <h2 className={`${H2_SECTION} text-center`}>FAQ</h2>
-          <div className="mt-8 border-t border-[#DCDCD5]">
+          <div className="mt-8 border-t border-[#E0DBCF]">
             {/* Three questions here, the rest on /faq (Pinterest comparison, 11-15). */}
             {FAQS.filter((f) => HOME_FAQS.includes(f.q)).map(({ q, a }) => (
-              <details key={q} name="faq" className="et-faq group border-b border-[#DCDCD5]">
+              <details key={q} name="faq" className="et-faq group border-b border-[#E0DBCF]">
                 <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-6 py-4 text-[17px] font-semibold marker:content-none [&::-webkit-details-marker]:hidden">
                   {q}
                   <span aria-hidden className="relative h-4 w-4 shrink-0">

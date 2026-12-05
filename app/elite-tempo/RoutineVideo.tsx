@@ -107,19 +107,19 @@ export default function RoutineVideo({
           aria-label={label}
           width={600}
           height={750}
-          className="block aspect-[4/5] w-full bg-[#DCDCD6] object-cover md:rounded-[22px]"
+          className="block aspect-[4/5] w-full bg-[#E0DBCF] object-cover md:rounded-[22px]"
         />
         {/* The clock out of the limit (Eric chose option A, 11-04): white while the
             routine runs, green with a check once impact lands under the limit. Green
             is used only here, on purpose, to mean "under". */}
         <p
           className="absolute left-4 top-4 m-0 flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1.5 text-[16px] font-semibold shadow-[0_1px_2px_rgba(20,21,24,0.08)] transition-colors duration-300 [font-variant-numeric:tabular-nums]"
-          style={{ background: under ? "#2FA35A" : "rgba(255,255,255,0.94)", color: under ? "#FFFFFF" : "#141518" }}
+          style={{ background: under ? "#2FA35A" : "rgba(255,255,255,0.94)", color: under ? "#FFFFFF" : "#171717" }}
           aria-hidden
         >
           {under && <span>&#10003;</span>}
           {clock(shownT)}
-          <span className="font-medium" style={{ color: under ? "rgba(255,255,255,0.82)" : "#6B6D72" }}>
+          <span className="font-medium" style={{ color: under ? "rgba(255,255,255,0.82)" : "#676759" }}>
             / {clock(limit).replace(".0", "")}
           </span>
         </p>
@@ -129,7 +129,7 @@ export default function RoutineVideo({
           A fixed height with the name centered, so a two-line step never makes the
           card jump and the space above and below stays even (Eric, 11-05). */}
       <div className="flex min-h-[76px] items-center justify-center px-5 py-4 text-center md:px-0 md:pb-0">
-        <p key={done ? "impact" : current} className="et-step m-0 text-[19px] font-semibold leading-snug text-[#141518]" aria-live="polite">
+        <p key={done ? "impact" : current} className="et-step m-0 text-[19px] font-semibold leading-snug text-[#171717]" aria-live="polite">
           {done ? "Impact" : current < 0 ? "Ready" : steps[current].title}
         </p>
         <style>{`@keyframes et-step { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } } .et-step { animation: et-step 0.3s ease-out both; } @media (prefers-reduced-motion: reduce) { .et-step { animation: none; } }`}</style>

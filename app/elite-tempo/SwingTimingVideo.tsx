@@ -131,7 +131,7 @@ export default function SwingTimingVideo({
         aria-label={label}
         width={640}
         height={800}
-        className="block aspect-[4/5] w-full bg-[#DCDCD6] object-cover md:rounded-[22px]"
+        className="block aspect-[4/5] w-full bg-[#E0DBCF] object-cover md:rounded-[22px]"
       />
       {/* Labels build up as the swing plays (Eric, 11-05), one in each corner so the
           four make a square: backswing top left at the top, downswing bottom left and
@@ -143,7 +143,7 @@ export default function SwingTimingVideo({
           .map((c) => (
             <div key={c.label} aria-hidden className={`et-freeze absolute min-w-[96px] rounded-2xl bg-[rgba(20,21,24,0.72)] px-4 py-2.5 text-center text-white backdrop-blur-md ${c.pos}`}>
               <div className="text-[13px] font-medium text-white/75">{c.label}</div>
-              <div className="mt-0.5 text-[26px] font-semibold leading-none tracking-[-0.02em] [font-variant-numeric:tabular-nums]" style={{ color: c.gold ? "#F9C832" : "#fff" }}>
+              <div className="mt-0.5 text-[26px] font-semibold leading-none tracking-[-0.02em] [font-variant-numeric:tabular-nums]" style={{ color: c.gold ? "#FFF05A" : "#fff" }}>
                 {c.value}
               </div>
             </div>

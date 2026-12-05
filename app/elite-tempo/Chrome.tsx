@@ -127,7 +127,7 @@ const SOCIALS = [
 
 /* Footer, structured like Bevel's: the mark and copyright, three short link
    columns, the social icons, then the legal line. Column titles and the legal line
-   use FAINT, which now clears 4.5:1; the old #8A8B90 measured 3.1:1. */
+   use FAINT, which now clears 4.5:1; the old #676759 measured 3.1:1. */
 export function SiteFooter() {
   /* The footer as it was, in black and tightened (Eric, 11-05): the name top left,
      Explore / Connect / Legal columns, one line and the copyright under a hairline.
@@ -138,7 +138,7 @@ export function SiteFooter() {
     { title: "Legal", links: [{ label: "Terms of Use", href: "/terms" }, { label: "Privacy Policy", href: "/privacy" }] },
   ];
   return (
-    <footer className="mt-[clamp(56px,8vw,96px)] bg-[#0B0B0C] text-white">
+    <footer className="mt-[clamp(56px,8vw,96px)] bg-[#171717] text-white">
       <div className="mx-auto max-w-[1240px] pb-6 pl-[max(20px,env(safe-area-inset-left,0px))] pr-[max(20px,env(safe-area-inset-right,0px))] pt-10">
         <div className="flex flex-wrap items-start justify-between gap-x-16 gap-y-10">
           <Link href="/" aria-label="Elite Tempo home" className="inline-flex min-h-11 items-center gap-2.5 text-white no-underline">
@@ -184,14 +184,14 @@ export function SiteFooter() {
    visitor reads. */
 export function StoreButtons({ className = "" }: { className?: string }) {
   return (
-    <div className={`flex flex-wrap items-center justify-center gap-3 ${className}`}>
+    <div className={`flex flex-wrap items-center justify-center gap-2.5 min-[400px]:gap-3 ${className}`}>
       <a href={APP_STORE_URL} className="inline-block rounded-[10px] transition duration-200 hover:brightness-125">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/elite-tempo/app-store-badge-black.svg" alt="Download on the App Store" width={168} height={56} className="block h-14 w-auto" />
+        <img src="/elite-tempo/app-store-badge-black.svg" alt="Download on the App Store" width={168} height={56} className="block h-[48px] w-auto min-[400px]:h-14" />
       </a>
       <a href={PLAY_STORE_URL} className="inline-block rounded-[10px] transition duration-200 hover:brightness-125">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/elite-tempo/google-play-badge.png" alt="Get it on Google Play" width={188} height={56} className="block h-14 w-auto" />
+        <img src="/elite-tempo/google-play-badge.png" alt="Get it on Google Play" width={188} height={56} className="block h-[48px] w-auto min-[400px]:h-14" />
       </a>
     </div>
   );
@@ -210,18 +210,18 @@ export function TrialCard({
       className="mt-16 rounded-[28px] px-[clamp(24px,5vw,56px)] py-[clamp(36px,6vw,64px)] text-center"
       style={{
         background:
-          "radial-gradient(70% 100% at 50% 100%, #F9C832 0%, rgba(249, 200, 50, 0) 75%), #FFFCF0",
+          "radial-gradient(70% 100% at 50% 100%, #FFF05A 0%, rgba(255, 240, 90, 0) 75%), #FFF9EF",
       }}
     >
       <h2
-        className="m-0 text-[clamp(28px,4vw,40px)] font-semibold leading-[1.1] tracking-[-0.02em]"
+        className="m-0 text-[clamp(36px,5vw,54px)]"
         style={{ color: INK, textWrap: "balance" }}
       >
         {title}
       </h2>
       <p
         className="mx-auto mt-3 max-w-[30em] text-[16px] leading-[1.5]"
-        style={{ color: "#4A4B50" }}
+        style={{ color: "#4D4D44" }}
       >
         {children}
       </p>

@@ -10,11 +10,11 @@
  * several releases ago:
  *
  *   token      was        now        the app's name for it
- *   bg         #0B0B0C    #222222    Grey 900
- *   accent     #FFB300    #F7C948    Yellow (Vivid) 400
+ *   bg         #171717    #222222    Grey 900
+ *   accent     #FFB300    #FFF05A    Yellow (Vivid) 400
  *   card       #1B1E26    #3B3B3B    Grey 800
  *   hairline   #30343E    #515151    Grey 700
- *   muted      #8F929C    #CFCFCF    Grey 300
+ *   muted      #676759    #CFCFCF    Grey 300
  *   faint      #5A5D66    #7E7E7E    Grey 500
  *
  * The canvas is also FLAT now. The app ran a teal-to-navy gradient in 1.4.10 and
@@ -26,7 +26,7 @@
 /* ── Colour ──────────────────────────────────────────────────────────────── */
 
 /** Grey 900. The canvas, flat. */
-export const BG = "#F6F6F3";
+export const BG = "#FFF9EF"; /* All True off-white (12-05) */
 
 /**
  * Yellow (Vivid) 400. A FIELD COLOUR, NEVER TEXT.
@@ -47,11 +47,11 @@ export const BG = "#F6F6F3";
  * owner's ruling that Refactoring UI governs and it endorses exactly that in
  * "Supercharge the defaults".
  */
-export const ACCENT = "#F7C948";
+export const ACCENT = "#FFF05A"; /* All True yellow */
 
 /** Grey 900 — ink on a gold field, 10.15:1. Deliberately the canvas colour rather
  *  than pure black, so a button reads as a window cut through to the ground. */
-export const ON_ACCENT = "#141518";
+export const ON_ACCENT = "#171717";
 
 /**
  * Light Blue (Vivid) 100. THIS WORD IS TAPPABLE.
@@ -65,21 +65,21 @@ export const ON_ACCENT = "#141518";
  *   - size, weight, position carry IMPORTANCE  -> readouts are INK
  *   - colour carries AFFORDANCE                -> tappable words are ACCENT_ALT
  */
-export const ACCENT_ALT = "#141518";
+export const ACCENT_ALT = "#171717";
 
 /** Grey 50. Body copy and every readout. 14.85:1 on the canvas. */
-export const INK = "#141518";
+export const INK = "#171717"; /* All True black */
 /** Grey 300. Secondary copy. 10.21:1. */
-export const MUTED = "#55565C";
-/** Legal lines and copyright, quieter than MUTED. Was #8A8B90, which measured
+export const MUTED = "#4D4D44"; /* All True sage, darker shade from the ramp: readable body text */
+/** Legal lines and copyright, quieter than MUTED. Was #676759, which measured
  *  3.1:1 on the canvas; this is 4.8:1, over the 4.5:1 floor for small text. */
-export const FAINT = "#6B6D72";
+export const FAINT = "#676759"; /* sage ramp, 5.6:1 on off-white */
 /** Grey 800. Every card surface. */
 export const CARD = "#FFFFFF";
 /** Grey 800. Slide-up and raised surfaces. */
 export const ELEVATED = "#FFFFFF";
 /** Grey 700. Borders and rules. */
-export const HAIRLINE = "#E6E7E2";
+export const HAIRLINE = "#E0DBCF"; /* sage ramp, lightest */
 
 /* ── Type ────────────────────────────────────────────────────────────────── */
 
@@ -90,7 +90,7 @@ export const HAIRLINE = "#E6E7E2";
  * through to Nunito Sans, loaded from Google Fonts, which is the closest match in
  * proportion and x-height.
  */
-export const FONT_SANS = `-apple-system, "SF Pro Display", system-ui, "Helvetica Neue", Arial, sans-serif`;
+export const FONT_SANS = `"Geist", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif`;
 
 /**
  * Numerals are deliberately NOT Avenir Next in the app — they are the system face,

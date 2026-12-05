@@ -19,8 +19,8 @@ export type CompareRow = {
   down: number;
 };
 
-const GOLD = "#F9C832";
-const INK = "#141518";
+const GOLD = "#FFF05A";
+const INK = "#171717";
 
 export default function TigerCompare({ rows }: { rows: CompareRow[] }) {
   const longest = Math.max(...rows.map((r) => r.back + r.down));

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ET_SITE_URL, FONT_SANS } from "./theme";
+import "./brand.css";
 
 /* Scopes the Smart App Banner to the Elite Tempo subtree.
  *
