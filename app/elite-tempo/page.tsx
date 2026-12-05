@@ -15,11 +15,13 @@ import {
   PRICE_YEARLY_NUM,
   TRIAL_DAYS,
 } from "./data/pricing";
-import { SiteFooter, SkipLink } from "./Chrome";
+import { SiteFooter, SkipLink, StoreButtons } from "./Chrome";
 import { FAQS } from "./data/faqs";
 import { preload } from "react-dom";
 import {
   APP_STORE_URL,
+  DOWNLOAD_PATH,
+  PLAY_STORE_URL,
   INK,
   MUTED,
   etUrl,
@@ -38,11 +40,11 @@ import { description } from "../seo";
    rather than leading with the tagline. The tagline still carries the social cards
    and the on-page <h1>, where it does the persuading. */
 export const metadata: Metadata = {
-  title: "Elite Tempo | Golf Swing Tempo Trainer for iPhone",
+  title: "Elite Tempo | Golf Swing Tempo Trainer for iPhone and Android",
   /* Kept under the limit the way Google actually reads it: the strongest specific
      fact first, because the tail is what gets cut when a phone shows less. */
   description: description(
-    `Golf swing tempo trainer for iPhone. Match ${SWINGS.length} tour swings hand-timed to 1/100s, then record your own and get your exact ratio. Free for ${TRIAL_DAYS} days.`,
+    `Golf swing tempo trainer for iPhone and Android. Match ${SWINGS.length} tour swings hand-timed to 1/100s, then record your own and get your exact ratio. Free for ${TRIAL_DAYS} days.`,
   ),
   alternates: { canonical: etUrl() },
   keywords: [
@@ -94,12 +96,13 @@ const STRUCTURED_DATA = {
       alternateName: "Elite Tempo: Golf Swing Tempo Trainer",
       applicationCategory: "SportsApplication",
       applicationSubCategory: "Golf Swing Tempo Trainer",
-      operatingSystem: "iOS 17.0 or later",
+      operatingSystem: "iOS 17.0 or later, Android 9 or later",
       url: "https://elitetempo.app",
       downloadUrl: APP_STORE_URL,
       installUrl: APP_STORE_URL,
+      sameAs: [APP_STORE_URL, PLAY_STORE_URL],
       description:
-        "Golf swing tempo trainer for iPhone. Match the hand-timed tempo of tour players to 1/100 of a second, then film your own swing and mark takeaway, top and impact on a frame-accurate scrubber to get your own tempo.",
+        "Golf swing tempo trainer for iPhone and Android. Match the hand-timed tempo of tour players to 1/100 of a second, then film your own swing and mark takeaway, top and impact on a frame-accurate scrubber to get your own tempo.",
       featureList: [
         "Hand-timed tempo library of famous tour swings",
         "Frame-accurate marking of your own swing from video",
@@ -162,7 +165,7 @@ const HERO_SCREENS: { src: string; label: string; alt: string; clip?: string }[]
 ];
 
 const WRAP = "mx-auto max-w-[1240px] px-4";
-const HOME_FAQS = ["What makes Elite Tempo different?", "Do I need anything besides my iPhone?", "How much does it cost?"];
+const HOME_FAQS = ["What makes Elite Tempo different?", "Do I need anything besides my phone?", "How much does it cost?"];
 /* The type scale, cut 2026-11-04 from 17 sizes on the desktop page: 80 hero, 56 every
    section heading, 30 big numbers and quotes, 21 lead lines, 19 body, 16 small. */
 /* Section headings are small on purpose (Pinterest, 11-04): only the opening headline
@@ -310,13 +313,9 @@ export default function EliteTempoLanding() {
           <img src="/elite-tempo/video/close.jpg?v=4" alt="Eric hitting a tee shot in front of a gallery." loading="lazy" decoding="async" className="block aspect-[4/3] w-full rounded-[28px] object-cover md:aspect-[16/7]" style={{ objectPosition: "56% 60%" }} />
           <div className="pt-8">
           <h2 className={`${H2_SECTION} mx-auto max-w-[14em]`}>Time your own swing before you pay a thing.</h2>
-          <a
-            href={APP_STORE_URL}
-            className="mt-6 inline-flex min-h-12 items-center rounded-full px-7 text-[17px] font-semibold text-white no-underline transition hover:brightness-125"
-            style={{ background: INK }}
-          >
-            Download app
-          </a>
+          {/* Both store badges (12-05): the one place a computer visitor, sent here
+              by /download, picks a store. */}
+          <StoreButtons className="mt-6" />
           </div>
         </div>
       </section>
@@ -470,7 +469,7 @@ function FeatureSection({
 function DownloadButton({ big = false }: { big?: boolean }) {
   return (
     <a
-      href={APP_STORE_URL}
+      href={DOWNLOAD_PATH}
       className={`inline-flex items-center rounded-full font-semibold text-white no-underline transition hover:brightness-125 ${big ? "mt-7 min-h-12 px-7 text-[19px]" : "mt-6 min-h-11 px-5 text-[16px]"}`}
       style={{ background: INK }}
     >

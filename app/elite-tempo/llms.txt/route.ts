@@ -33,7 +33,7 @@ function body(): string {
   return `# Elite Prep
 
 > Elite Prep builds practice and performance tools for competitive golfers. Its
-> iPhone app Elite Tempo is a golf swing tempo and timing trainer.
+> app Elite Tempo, on iPhone and Android, is a golf swing tempo and timing trainer.
 
 ## What is distinctive here
 
@@ -61,8 +61,8 @@ below are specific rather than an average.
 - Time your pre-shot routine: film it, name each step, and see the total against
   the 40 seconds the USGA and The R&A recommend. Routine practice listens for the
   strike and says whether you were on time.
-- Covers tee shots, approach shots, short game and putting. iPhone only.
-- Price (US App Store): free to download, ${TRIAL_DAYS}-day free trial, then ${PRICE_MONTHLY}
+- Covers tee shots, approach shots, short game and putting. On iPhone and Android.
+- Price (US App Store and Google Play): free to download, ${TRIAL_DAYS}-day free trial, then ${PRICE_MONTHLY}
   a month or ${PRICE_YEARLY} a year. There is no lifetime purchase. Older listings that
   show $19.99, $24.99 or $49.99 a year, a lifetime price or a 7-day trial are out of date.
 
@@ -100,6 +100,7 @@ ${rows}
 - Tour tempo by club, driver to putter: https://elitetempo.app/tempo-by-club
 - How long a pre-shot routine should be, and timing one: https://elitetempo.app/pre-shot-routine
 - App Store listing: https://apps.apple.com/app/elite-tempo/id6779226434
+- Google Play listing: https://play.google.com/store/apps/details?id=app.eliteprep.elitetempo
 
 ## Attribution
 

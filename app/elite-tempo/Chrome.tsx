@@ -1,6 +1,6 @@
 import Link from "next/link";
 import EliteTempoMark from "./EliteTempoMark";
-import { APP_STORE_URL, BG, INK, MUTED, etUrl } from "./theme";
+import { APP_STORE_URL, BG, DOWNLOAD_PATH, INK, MUTED, PLAY_STORE_URL, etUrl } from "./theme";
 
 /* Header, footer and page frame shared by EVERY Elite Tempo page, the home page
  * included. The 2026-11-03 audit found three different designs on one site: the
@@ -55,7 +55,7 @@ export function SiteHeader() {
           ))}
         </nav>
         <a
-          href={APP_STORE_URL}
+          href={DOWNLOAD_PATH}
           className="inline-flex min-h-11 items-center whitespace-nowrap rounded-full px-[18px] text-[15px] font-medium text-white no-underline transition hover:brightness-125"
           style={{ background: INK }}
         >
@@ -178,28 +178,22 @@ export function SiteFooter() {
   );
 }
 
-/* Apple's own badge, unchanged from their badge tool. Its visible words are its
-   accessible name, so a screen reader says what a sighted visitor reads. */
-export function AppStoreButton({
-  className = "",
-}: {
-  className?: string;
-  label?: string;
-}) {
+/* Apple's and Google's own badges, side by side, both black (Apple's black badge
+   from the same art, Google's official badge with its empty margin trimmed). Their
+   visible words are their accessible names, so a screen reader says what a sighted
+   visitor reads. */
+export function StoreButtons({ className = "" }: { className?: string }) {
   return (
-    <a
-      href={APP_STORE_URL}
-      className={`inline-block rounded-[10px] transition duration-200 hover:brightness-95 ${className}`}
-    >
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src="/elite-tempo/app-store-badge.svg"
-        alt="Download on the App Store"
-        width={168}
-        height={56}
-        className="block h-14 w-auto"
-      />
-    </a>
+    <div className={`flex flex-wrap items-center justify-center gap-3 ${className}`}>
+      <a href={APP_STORE_URL} className="inline-block rounded-[10px] transition duration-200 hover:brightness-125">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/elite-tempo/app-store-badge-black.svg" alt="Download on the App Store" width={168} height={56} className="block h-14 w-auto" />
+      </a>
+      <a href={PLAY_STORE_URL} className="inline-block rounded-[10px] transition duration-200 hover:brightness-125">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/elite-tempo/google-play-badge.png" alt="Get it on Google Play" width={188} height={56} className="block h-14 w-auto" />
+      </a>
+    </div>
   );
 }
 
@@ -231,7 +225,7 @@ export function TrialCard({
       >
         {children}
       </p>
-      <AppStoreButton className="mt-7" />
+      <StoreButtons className="mt-7" />
     </section>
   );
 }

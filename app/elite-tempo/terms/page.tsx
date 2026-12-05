@@ -90,11 +90,13 @@ export default function EliteTempoTerms() {
               never renews.
             </p>
             <p>
-              All payments are processed by Apple through your Apple ID; we do not
-              handle your payment information. You can restore a previous purchase
-              on a new device in Settings.{" "}
-              <strong style={{ color: INK }}>Refunds are handled by Apple</strong>{" "}
-              under the App Store terms; we cannot issue App Store refunds directly.
+              All payments are processed by Apple through your Apple ID on iPhone, or
+              by Google through your Google account on Android; we do not handle your
+              payment information. You can restore a previous purchase on a new device
+              in Settings.{" "}
+              <strong style={{ color: INK }}>Refunds are handled by Apple or Google</strong>{" "}
+              under the App Store or Google Play terms; we cannot issue store refunds
+              directly.
             </p>
           </Section>
 
@@ -171,7 +173,8 @@ export default function EliteTempoTerms() {
               </li>
               <li>
                 Your license is limited to use on Apple-branded devices you own or
-                control, per the App Store Usage Rules.
+                control, per the App Store Usage Rules, or on Android devices you own
+                or control, per the Google Play Terms of Service.
               </li>
               <li>
                 Apple has no obligation to provide maintenance or support for the

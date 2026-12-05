@@ -128,6 +128,9 @@ export const TRACKING_MARK = "0.04em";
 /* ── Misc ────────────────────────────────────────────────────────────────── */
 
 export const APP_STORE_URL = "https://apps.apple.com/app/elite-tempo/id6779226434";
+export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=app.eliteprep.elitetempo";
+/* Sends a phone to its own store; a computer to the badges. See download/route.ts. */
+export const DOWNLOAD_PATH = "/download";
 
 /* Elite Tempo's own domain, as of 2026-09-14.
  *

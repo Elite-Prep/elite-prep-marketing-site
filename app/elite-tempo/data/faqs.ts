@@ -19,12 +19,12 @@ export const FAQS: { q: string; a: string }[] = [
     a: "Yes. Keep your phone in your bag and hear your timing as beats in your headphones.",
   },
   {
-    q: "Do I need anything besides my iPhone?",
-    a: "No. Use your camera or import a video you already have. Elite Tempo works on iPhone only.",
+    q: "Do I need anything besides my phone?",
+    a: "No. Use your camera or import a video you already have. Elite Tempo works on iPhone and Android.",
   },
   {
     q: `How much does it cost?`,
-    a: `Try it free for ${TRIAL_DAYS} days. After that, it’s ${PRICE_YEARLY} a year or ${PRICE_MONTHLY} a month. Cancel anytime in your iPhone settings.`,
+    a: `Try it free for ${TRIAL_DAYS} days. After that, it’s ${PRICE_YEARLY} a year or ${PRICE_MONTHLY} a month. Cancel anytime in your iPhone settings or in Google Play subscriptions on Android.`,
   },
 ];
 

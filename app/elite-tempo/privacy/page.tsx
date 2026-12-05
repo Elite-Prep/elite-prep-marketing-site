@@ -95,11 +95,13 @@ export default function EliteTempoPrivacy() {
               <li>
                 <strong style={{ color: INK }}>Purchases.</strong> Your subscription
                 to Elite Tempo Pro, monthly or yearly, is processed entirely by{" "}
-                <strong style={{ color: INK }}>Apple</strong> through the App Store.
-                We never see your payment card details. Apple tells the app only
+                <strong style={{ color: INK }}>Apple</strong> through the App Store on
+                iPhone, or by <strong style={{ color: INK }}>Google</strong> through
+                Google Play on Android.
+                We never see your payment card details. The store tells the app only
                 whether a subscription or past purchase is active, so the app can
-                unlock. See Apple&apos;s privacy policy for how Apple handles
-                payments.
+                unlock. See Apple&apos;s or Google&apos;s privacy policy for how they
+                handle payments.
               </li>
               <li>
                 <strong style={{ color: INK }}>

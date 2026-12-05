@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { APP_STORE_URL, INK } from "./theme";
+import { DOWNLOAD_PATH, INK } from "./theme";
 
 /* The home page's top bar, Pinterest style (Eric, 11-04): one solid bar flush to
  * the top of the screen from the first frame, never scrolling away, with the app
@@ -42,7 +42,7 @@ export default function FloatingHeader() {
             FAQs
           </Link>
           <a
-            href={APP_STORE_URL}
+            href={DOWNLOAD_PATH}
             className="inline-flex min-h-11 items-center whitespace-nowrap rounded-full px-[18px] text-[15px] font-semibold text-white no-underline transition hover:brightness-125"
             style={{ background: INK }}
           >
