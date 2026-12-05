@@ -75,9 +75,9 @@ const ORGANIZATION_SCHEMA = {
       url: SITE_URL,
       logo: `${SITE_URL}/icon.png`,
       description:
-        "Elite Prep builds practice and performance tools for competitive golfers, including Elite Tempo, a golf swing tempo and timing trainer for iPhone.",
+        "Elite Prep builds practice and performance tools for competitive golfers, including Elite Tempo, a golf swing tempo and timing trainer for iPhone and Android.",
       email: "ebusalacchi@eliteprep.app",
-      sameAs: ["https://apps.apple.com/app/elite-tempo/id6779226434"],
+      sameAs: ["https://apps.apple.com/app/elite-tempo/id6779226434", "https://play.google.com/store/apps/details?id=app.eliteprep.elitetempo"],
     },
     {
       "@type": "WebSite",
